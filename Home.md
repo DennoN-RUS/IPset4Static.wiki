@@ -11,7 +11,8 @@
 Требует установленного и настроенного AdguardHome или dnsmasq, перед началом установки 
 
 ### [Перед установкой](https://github.com/DennoN-RUS/IPset4Static/wiki/Перед-установкой)
-* * [Установка и настройка AdguardHome](https://github.com/DennoN-RUS/IPset4Static/wiki/AdguardHome) или [Установка и настройка dnsmasq](https://github.com/DennoN-RUS/IPset4Static/wiki/dnsmasq)
+* [Описание](https://github.com/DennoN-RUS/IPset4Static/wiki/AdguardHome) или [Установка и настройка dnsmasq](https://github.com/DennoN-RUS/IPset4Static/wiki/Перед-установкой#Описание)
+* [Установка и настройка AdguardHome](https://github.com/DennoN-RUS/IPset4Static/wiki/AdguardHome) или [Установка и настройка dnsmasq](https://github.com/DennoN-RUS/IPset4Static/wiki/dnsmasq)
 ### [Установка](https://github.com/DennoN-RUS/IPset4Static/wiki/Установка)
 * [Основная](https://github.com/DennoN-RUS/IPset4Static/wiki/Установка#Основная)
 * [Настройка](https://github.com/DennoN-RUS/IPset4Static/wiki/Установка#Настройка)
