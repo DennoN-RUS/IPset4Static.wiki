@@ -1,6 +1,7 @@
 # IPsetStatic 
 ## [Описание проекта](https://github.com/DennoN-RUS/IPset4Static/wiki/Home)
 ### [Перед установкой](https://github.com/DennoN-RUS/IPset4Static/wiki/Перед-установкой)
+* [Описание](https://github.com/DennoN-RUS/IPset4Static/wiki/Перед-установкой#Описание)
 * [Установка и настройка AdguardHome](https://github.com/DennoN-RUS/IPset4Static/wiki/AdguardHome) 
 * [Установка и настройка dnsmasq](https://github.com/DennoN-RUS/IPset4Static/wiki/dnsmasq)
 ### [Установка](https://github.com/DennoN-RUS/IPset4Static/wiki/Установка)
