@@ -1,7 +1,7 @@
 ## Установка dnsmasq
 1. Подключиться к entware по ssh: `ssh root@192.168.1.1 -p 222`
 2. `opkg update` - обновить пакеты opkg
-3. `opkg install dmsmasq-full` - установить dnsmasq
+3. `opkg install dnsmasq-full` - установить dnsmasq
 
 ## Настройка кастомного DNS-сервера
 1. Отключить дефолтный DNS-сервер:
@@ -35,4 +35,4 @@
        * Список всех серверов можно посмотреть командой `cat /var/ndnproxymain.conf | grep dns_server` и прописать их, меняя знак `:` на `#`
     * Данные настройки представлены как минимально необходимые. Ознакомится со всеми возможностями можно например на основной странице по [dnsmasq](https://dnsmasq.org/docs/dnsmasq-man.html)
 3. Настройка завершена. Нужно перезапустить dnsmasq командой:
-   `/etc/init.d/S56dnsmasq restart`. Проверить, что он запустился: `/etc/init.d/S56dnsmasq check`.
+   `/opt/etc/init.d/S56dnsmasq restart`. Проверить, что он запустился: `/opt/etc/init.d/S56dnsmasq check`.
